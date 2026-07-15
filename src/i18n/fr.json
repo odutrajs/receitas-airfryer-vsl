@@ -1,0 +1,190 @@
+{
+  "urgency": {
+    "text": "L'OFFRE EXPIRE DANS :"
+  },
+  "hero": {
+    "eyebrow": "+3 500 personnes ont déjà transformé leur cuisine",
+    "headline": "Votre Air Fryer Peut Faire",
+    "headlineHighlight": "Bien Plus",
+    "headlineSuffix": "Que Vous Ne l'Imaginez",
+    "sub": "Regardez la vidéo ci-dessous et découvrez comment +200 recettes pratiques vont mettre fin à la monotonie dans votre cuisine — sans prise de tête.",
+    "cta": "JE VEUX MES 200 RECETTES MAINTENANT",
+    "trustImmediate": "Accès immédiat",
+    "trustSecure": "Achat 100% Sécurisé",
+    "trustGuarantee": "Garantie 15 Jours"
+  },
+  "pain": {
+    "title": "Vous avez acheté votre Air Fryer et...",
+    "items": [
+      "Elle reste <strong>dans un coin</strong> de la cuisine à prendre la poussière",
+      "Vous ne faites que <strong>des frites et des nuggets</strong> parce que vous ne savez pas quoi d'autre préparer",
+      "Vous cherchez des recettes sur internet et <strong>aucune ne donne le résultat attendu</strong>",
+      "Vous n'avez pas le temps d'<strong>expérimenter</strong> des recettes compliquées"
+    ],
+    "conclusion": "Si vous vous êtes reconnu(e) dans au moins <strong>une</strong> de ces situations, ce message est pour vous."
+  },
+  "solution": {
+    "eyebrow": "La Solution",
+    "title": "+200 Recettes Testées et Approuvées pour Transformer votre Air Fryer",
+    "desc": "La Chef Luana Queiroz a rassemblé les meilleures recettes sucrées et salées dans un guide pratique, illustré et facile à suivre — parfait pour varier vos menus chaque jour <strong>sans salir l'Air Fryer</strong>.",
+    "benefits": [
+      { "title": "+200 Recettes", "desc": "Petit-déjeuner, déjeuner, dîner et desserts classés par catégorie" },
+      { "title": "Rapides et Pratiques", "desc": "La plupart prêtes en moins de 20 minutes, sans complications" },
+      { "title": "Illustrées", "desc": "Étape par étape avec photos pour ne jamais se tromper" },
+      { "title": "Air Fryer Propre", "desc": "Recettes sélectionnées pour faciliter le nettoyage" },
+      { "title": "Toute la Famille", "desc": "Des recettes qui plaisent aux adultes et aux enfants" },
+      { "title": "Accès Mobile", "desc": "Lisez sur votre téléphone, ordinateur ou imprimez" }
+    ]
+  },
+  "recipes": {
+    "eyebrow": "Preuve Réelle",
+    "title": "Découvrez Quelques Recettes que Vous Apprendrez",
+    "showcaseTitle": "+ 188 Recettes Supplémentaires de la Chef Luana",
+    "categories": [
+      "Petit-Déjeuner Léger — <strong>50 recettes</strong>",
+      "Pains, Gâteaux et Pâtes Sans Gluten — <strong>55 recettes</strong>",
+      "Déjeuners et Dîners Pratiques — <strong>70 recettes</strong>",
+      "Encas et Amuse-Bouches Sains — <strong>50 recettes</strong>",
+      "Desserts Sans Sucre — <strong>65 recettes</strong>",
+      "Recettes Sans Lactose — <strong>35 recettes</strong>",
+      "Sauces et Accompagnements — <strong>25 recettes</strong>",
+      "Boissons et Extras — <strong>15 recettes</strong>"
+    ],
+    "cta": "JE VEUX TOUTES LES 200 RECETTES"
+  },
+  "perfectFor": {
+    "title": "Ce Livre est Parfait Pour Vous Si...",
+    "items": [
+      "Vous avez un air fryer mais l'utilisez peu",
+      "Vous faites toujours les mêmes recettes",
+      "Vous voulez cuisiner sans complications",
+      "Vous êtes à court d'idées de repas",
+      "Vous cherchez des recettes rapides au quotidien",
+      "Vous voulez varier sans dépenser plus",
+      "Vous voulez faire plaisir à toute la famille",
+      "Vous voulez tirer le meilleur de votre air fryer"
+    ]
+  },
+  "bonus": {
+    "eyebrow": "Cadeau Spécial",
+    "title": "Achetez Maintenant et Recevez +6 Bonus Exclusifs",
+    "items": [
+      { "tag": "BONUS 1", "title": "Liste de Courses Intelligente", "desc": "4 semaines organisées pour économiser temps et argent au supermarché.", "price": "5,99 €" },
+      { "tag": "BONUS 2", "title": "Menu de 30 Jours Prêt", "desc": "Plan complet avec déjeuners, dîners, goûters et desserts.", "price": "9,99 €" },
+      { "tag": "BONUS 3", "title": "Guide de Congélation et Réchauffage", "desc": "Comment congeler et réchauffer en gardant saveur, texture et praticité.", "price": "4,99 €" },
+      { "tag": "BONUS 4", "title": "30 Assaisonnements et Sauces", "desc": "Combinaisons pratiques pour transformer vos recettes à l'air fryer.", "price": "4,99 €" },
+      { "tag": "BONUS 5", "title": "50 Recettes Prêtes en 15 Min", "desc": "Recettes rapides, savoureuses et faciles pour votre routine chargée.", "price": "7,99 €" },
+      { "tag": "BONUS 6", "title": "+40 Dîners Romantiques en Couple", "desc": "Recettes sophistiquées et faciles pour surprendre l'être aimé.", "price": "6,99 €" }
+    ],
+    "totalLabel": "Valeur Totale des Bonus :",
+    "totalOld": "40,94 €",
+    "totalFree": "TOUT GRATUIT AUJOURD'HUI !",
+    "free": "GRATUIT AUJOURD'HUI"
+  },
+  "reviews": {
+    "eyebrow": "Preuve Sociale",
+    "title": "+3 500 Personnes Ont Déjà Transformé Leur Routine en Cuisine",
+    "ratingCount": "3 541 avis vérifiés",
+    "items": [
+      { "initials": "AM", "name": "Ana M.", "text": "Je n'utilisais mon air fryer que pour les frites. Après avoir eu le livre, j'ai découvert qu'on peut faire des gâteaux, du pain au fromage et même des lasagnes. C'est devenu mon appareil préféré !" },
+      { "initials": "JS", "name": "Juliana S.", "text": "J'ai acheté pour les recettes rapides et j'ai déjà fait du poulet croustillant, des pommes de terre rustiques et du brownie. Tout est parfait et ça salit à peine." },
+      { "initials": "CF", "name": "Camila F.", "text": "Mon air fryer restait inutilisé depuis des mois. Maintenant je l'utilise tous les jours. Les recettes de petit-déjeuner et goûter ont sauvé ma routine chargée." },
+      { "initials": "PR", "name": "Patricia R.", "text": "Ma fille adore les recettes sucrées. On fait des cookies, des muffins et même du pain d'épices ensemble. C'est délicieux !" },
+      { "initials": "RB", "name": "Renata B.", "text": "Les recettes sont bien expliquées et ne demandent pas d'ingrédients introuvables. La croquette de manioc est devenue un succès à chaque réunion de famille." },
+      { "initials": "LC", "name": "Larissa C.", "text": "On peut faire pratiquement tout dans l'air fryer. Poulet, poisson, viande, sucreries, salées... Je ne doute plus jamais de quoi faire pour le dîner." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Offre à Durée Limitée",
+    "title": "Choisissez Votre Formule et Commencez Aujourd'hui",
+    "desc": "Accès immédiat · Payez une fois, accédez pour toujours",
+    "basic": {
+      "badge": "Offre Basique",
+      "title": "+200 Recettes Air Fryer",
+      "features": [
+        "200 Recettes Délicieuses",
+        "Recettes qui gardent l'Air Fryer propre",
+        "Accès à Vie",
+        "Livraison Immédiate par E-mail"
+      ],
+      "oldPrice": "Au lieu de 19,99 €",
+      "currency": "€",
+      "price": "2",
+      "cta": "Acheter Maintenant"
+    },
+    "premium": {
+      "badge": "BEST-SELLER",
+      "title": "+365 Recettes Premium",
+      "features": [
+        "365 Recettes Délicieuses",
+        "Petit-déjeuner, déjeuner, dîner et desserts",
+        "Recettes pour toute la famille",
+        "Air Fryer toujours propre",
+        "Accès à Vie",
+        "Livraison Immédiate par E-mail"
+      ],
+      "bonusLabel": "+ 6 Bonus Exclusifs :",
+      "bonusList": [
+        "Liste de Courses",
+        "Menu 30 Jours",
+        "Guide Congélation",
+        "30 Assaisonnements et Sauces",
+        "50 Recettes en 15min",
+        "40 Dîners Romantiques"
+      ],
+      "oldPrice": "Au lieu de 39,99 €",
+      "currency": "€",
+      "price": "4",
+      "cta": "JE VEUX LA FORMULE PREMIUM"
+    },
+    "whatsapp": {
+      "title": "Accès IMMÉDIAT sur WhatsApp !",
+      "desc": "Vous recevez le contenu instantanément sur votre téléphone"
+    }
+  },
+  "guarantee": {
+    "title": "Garantie Inconditionnelle de 15 Jours",
+    "desc": "Testez les recettes pendant 15 jours. Si vous n'êtes pas 100% satisfait(e), nous remboursons <strong>tout votre argent</strong>, sans questions. Zéro risque pour vous.",
+    "cta": "Acheter en Toute Sécurité"
+  },
+  "delivery": {
+    "title": "Comment Vous Allez Recevoir",
+    "desc": "Accès débloqué instantanément, à votre façon",
+    "items": [
+      { "title": "Sur le Téléphone", "desc": "Accédez de partout" },
+      { "title": "Sur l'Ordinateur", "desc": "Grand écran pour cuisiner" },
+      { "title": "À Imprimer", "desc": "Votre cahier de recettes" },
+      { "title": "Envoi Immédiat", "desc": "Débloqué en quelques secondes" }
+    ]
+  },
+  "faq": {
+    "title": "Questions Fréquentes",
+    "items": [
+      { "q": "Les recettes sont-elles vraiment bonnes ?", "a": "Oui. Elles ont été conçues spécialement pour l'air fryer, en conservant saveur, texture croustillante et apparence irrésistible, sans beaucoup d'huile." },
+      { "q": "Ça fonctionne avec n'importe quel modèle d'air fryer ?", "a": "Oui. Les recettes fonctionnent avec tout modèle, quelle que soit la marque ou la capacité. Il suffit d'ajuster le temps et la température si nécessaire." },
+      { "q": "Faut-il des ingrédients chers ou rares ?", "a": "Non. La plupart utilisent des ingrédients abordables et faciles à trouver dans les supermarchés habituels." },
+      { "q": "Les recettes conviennent-elles à toute la famille ?", "a": "Oui. Des recettes sucrées et salées pensées pour plaire aux adultes et aux enfants." },
+      { "q": "Les recettes sont-elles faciles à réaliser ?", "a": "Oui. Des étapes claires, des ingrédients organisés et des préparations simples." },
+      { "q": "Faut-il savoir cuisiner ?", "a": "Non. Même les débutants peuvent suivre. Le contenu est pensé pour les personnes ayant peu d'expérience." },
+      { "q": "Les recettes salissent-elles l'air fryer ?", "a": "Non. Des recettes pratiques ont été sélectionnées pour garder votre air fryer propre." },
+      { "q": "Comment vais-je recevoir le produit ?", "a": "Après l'achat, vous recevez un accès immédiat par e-mail. Consultable sur téléphone, ordinateur, tablette ou à imprimer." },
+      { "q": "Et si ça ne me plaît pas ?", "a": "Vous avez 15 jours de garantie inconditionnelle. Si vous n'êtes pas satisfait(e), nous remboursons tout votre argent." },
+      { "q": "Combien de temps ai-je accès ?", "a": "L'accès est à vie. Vous achetez une fois et consultez les recettes quand vous le souhaitez." }
+    ],
+    "cta": "JE VEUX MES RECETTES MAINTENANT"
+  },
+  "finalCta": {
+    "title": "Ne Laissez Pas Votre Air Fryer Prendre la Poussière",
+    "desc": "Transformez votre cuisine avec +200 recettes pratiques pour seulement",
+    "price": "2 €",
+    "cta": "JE VEUX COMMENCER MAINTENANT",
+    "trustSecure": "Achat Sécurisé",
+    "trustGuarantee": "Garantie 15 Jours",
+    "trustImmediate": "Accès Immédiat"
+  },
+  "stickyCta": "JE VEUX MES RECETTES",
+  "footer": {
+    "rights": "+200 Recettes Délicieuses à l'Air Fryer © 2026. Tous droits réservés.",
+    "disclaimer": "Ce site n'est affilié ni à Facebook, ni à Google, ni à aucune autre plateforme."
+  }
+}

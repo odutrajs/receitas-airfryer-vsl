@@ -1,0 +1,190 @@
+{
+  "urgency": {
+    "text": "OFFER EXPIRES IN:"
+  },
+  "hero": {
+    "eyebrow": "+3,500 people have already transformed their kitchen",
+    "headline": "Your Air Fryer Can Do",
+    "headlineHighlight": "So Much More",
+    "headlineSuffix": "Than You Think",
+    "sub": "Watch the video below and discover how 200+ easy recipes will end the boredom in your kitchen — no hassle.",
+    "cta": "I WANT MY 200 RECIPES NOW",
+    "trustImmediate": "Instant access",
+    "trustSecure": "100% Secure Purchase",
+    "trustGuarantee": "15-Day Guarantee"
+  },
+  "pain": {
+    "title": "You bought your Air Fryer and...",
+    "items": [
+      "It's been <strong>sitting in the corner</strong> of your kitchen collecting dust",
+      "You only make <strong>fries and nuggets</strong> because you don't know what else to cook",
+      "You search for recipes online and <strong>none of them turn out right</strong>",
+      "You don't have time to <strong>experiment</strong> with complicated recipes"
+    ],
+    "conclusion": "If you related to at least <strong>one</strong> of these situations, this message is for you."
+  },
+  "solution": {
+    "eyebrow": "The Solution",
+    "title": "200+ Tested & Approved Recipes to Transform Your Air Fryer",
+    "desc": "Chef Luana Queiroz gathered the best sweet and savory recipes in a practical, illustrated, easy-to-follow guide — perfect for anyone who wants to vary their menu every day <strong>without messing up the Air Fryer</strong>.",
+    "benefits": [
+      { "title": "200+ Recipes", "desc": "Breakfast, lunch, dinner and desserts organized by category" },
+      { "title": "Quick & Easy", "desc": "Most ready in under 20 minutes, no hassle" },
+      { "title": "Illustrated", "desc": "Step by step with photos so you never go wrong" },
+      { "title": "Keeps Air Fryer Clean", "desc": "Selected recipes that make cleanup easy" },
+      { "title": "For the Whole Family", "desc": "Recipes that please both adults and kids" },
+      { "title": "Mobile Access", "desc": "Read on your phone, computer or print it" }
+    ]
+  },
+  "recipes": {
+    "eyebrow": "Real Proof",
+    "title": "See Some Recipes You'll Learn",
+    "showcaseTitle": "+ 188 Extra Recipes from Chef Luana",
+    "categories": [
+      "Light Breakfast — <strong>50 recipes</strong>",
+      "Gluten-Free Breads, Cakes & Doughs — <strong>55 recipes</strong>",
+      "Practical Lunches & Dinners — <strong>70 recipes</strong>",
+      "Healthy Snacks & Appetizers — <strong>50 recipes</strong>",
+      "Sugar-Free Desserts — <strong>65 recipes</strong>",
+      "Dairy-Free Recipes — <strong>35 recipes</strong>",
+      "Sauces & Side Dishes — <strong>25 recipes</strong>",
+      "Drinks & Extras — <strong>15 recipes</strong>"
+    ],
+    "cta": "I WANT ALL 200 RECIPES"
+  },
+  "perfectFor": {
+    "title": "This Book is Perfect For You If...",
+    "items": [
+      "You have an air fryer but barely use it",
+      "You always make the same recipes",
+      "You want to cook without complications",
+      "You run out of ideas for meals",
+      "You need quick recipes for daily life",
+      "You want variety without spending more",
+      "You want to please the whole family",
+      "You want to get the most out of your air fryer"
+    ]
+  },
+  "bonus": {
+    "eyebrow": "Special Gift",
+    "title": "Buy Now and Get +6 Exclusive Bonuses",
+    "items": [
+      { "tag": "BONUS 1", "title": "Smart Shopping List", "desc": "4 organized weeks to save time and money at the store.", "price": "$5.99" },
+      { "tag": "BONUS 2", "title": "30-Day Meal Plan", "desc": "Complete plan with lunches, dinners, snacks and desserts.", "price": "$9.99" },
+      { "tag": "BONUS 3", "title": "Freezing & Reheating Guide", "desc": "How to freeze and reheat keeping flavor, texture and convenience.", "price": "$4.99" },
+      { "tag": "BONUS 4", "title": "30 Seasonings & Sauces", "desc": "Practical combinations to transform your air fryer recipes.", "price": "$4.99" },
+      { "tag": "BONUS 5", "title": "50 Recipes Ready in 15 Min", "desc": "Quick, tasty and easy recipes for your busy routine.", "price": "$7.99" },
+      { "tag": "BONUS 6", "title": "+40 Romantic Dinners for Couples", "desc": "Sophisticated and easy recipes to surprise the one you love.", "price": "$6.99" }
+    ],
+    "totalLabel": "Total Bonus Value:",
+    "totalOld": "$40.94",
+    "totalFree": "ALL FREE TODAY!",
+    "free": "FREE TODAY"
+  },
+  "reviews": {
+    "eyebrow": "Social Proof",
+    "title": "+3,500 People Have Already Transformed Their Kitchen Routine",
+    "ratingCount": "3,541 verified reviews",
+    "items": [
+      { "initials": "AM", "name": "Ana M.", "text": "I only used my air fryer for fries. After getting the book, I discovered I can make cake, cheese bread and even lasagna. It became my favorite appliance!" },
+      { "initials": "JS", "name": "Juliana S.", "text": "I bought it for the quick recipes and already made crispy chicken, rustic potatoes and brownies. Everything comes out perfect and barely dirties anything." },
+      { "initials": "CF", "name": "Camila F.", "text": "My air fryer was sitting unused for months. Now I use it every day. The breakfast and snack recipes saved my busy routine." },
+      { "initials": "PR", "name": "Patricia R.", "text": "My daughter loves the sweet recipes. We make cookies, muffins and even honey bread together. It's delicious!" },
+      { "initials": "RB", "name": "Renata B.", "text": "The recipes are well-explained and don't require hard-to-find ingredients. The cassava croquette became a hit at every family gathering." },
+      { "initials": "LC", "name": "Larissa C.", "text": "You can make practically everything in the air fryer. Chicken, fish, meat, sweets, savory... I never doubt what to make for dinner anymore." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Limited Time Offer",
+    "title": "Choose Your Plan and Start Today",
+    "desc": "Instant access · Pay once, access forever",
+    "basic": {
+      "badge": "Basic Offer",
+      "title": "+200 Air Fryer Recipes",
+      "features": [
+        "200 Delicious Recipes",
+        "Recipes that keep your Air Fryer clean",
+        "Lifetime Access",
+        "Instant Email Delivery"
+      ],
+      "oldPrice": "From $19.99",
+      "currency": "$",
+      "price": "2",
+      "cta": "Buy Now"
+    },
+    "premium": {
+      "badge": "BEST SELLER",
+      "title": "+365 Premium Recipes",
+      "features": [
+        "365 Delicious Recipes",
+        "Breakfast, lunch, dinner and desserts",
+        "Recipes for the whole family",
+        "Keeps your Air Fryer clean",
+        "Lifetime Access",
+        "Instant Email Delivery"
+      ],
+      "bonusLabel": "+ 6 Exclusive Bonuses:",
+      "bonusList": [
+        "Shopping List",
+        "30-Day Meal Plan",
+        "Freezing Guide",
+        "30 Seasonings & Sauces",
+        "50 Recipes in 15min",
+        "40 Romantic Dinners"
+      ],
+      "oldPrice": "From $39.99",
+      "currency": "$",
+      "price": "4",
+      "cta": "I WANT THE PREMIUM PLAN"
+    },
+    "whatsapp": {
+      "title": "INSTANT Access on WhatsApp!",
+      "desc": "You receive the content right away on your phone"
+    }
+  },
+  "guarantee": {
+    "title": "Unconditional 15-Day Guarantee",
+    "desc": "Try the recipes for 15 days. If you're not 100% satisfied, we'll refund <strong>all your money</strong>, no questions asked. Zero risk for you.",
+    "cta": "Buy With Confidence"
+  },
+  "delivery": {
+    "title": "How You'll Receive It",
+    "desc": "Access unlocked instantly, your way",
+    "items": [
+      { "title": "On Your Phone", "desc": "Access from anywhere" },
+      { "title": "On Your Computer", "desc": "Big screen for cooking" },
+      { "title": "Print It", "desc": "Your recipe notebook" },
+      { "title": "Instant Delivery", "desc": "Unlocked in seconds" }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      { "q": "Do the recipes actually taste good?", "a": "Yes. They were designed specifically for the air fryer, keeping flavor, crunchy texture and irresistible appearance without needing much oil." },
+      { "q": "Does it work with any air fryer model?", "a": "Yes. The recipes work with any model, regardless of brand or capacity. Just adjust time and temperature when needed." },
+      { "q": "Do I need expensive or hard-to-find ingredients?", "a": "No. Most recipes use affordable, easy-to-find ingredients from regular stores." },
+      { "q": "Are the recipes suitable for the whole family?", "a": "Yes. Sweet and savory recipes designed to please both adults and children." },
+      { "q": "Are the recipes easy to make?", "a": "Yes. Straightforward step-by-step, organized ingredients and easy preparations." },
+      { "q": "Do I need to know how to cook?", "a": "No. Even beginners can follow along. The content is designed for people with little cooking experience." },
+      { "q": "Do the recipes make the air fryer dirty?", "a": "No. Practical recipes were selected to help keep your air fryer clean." },
+      { "q": "How will I receive the product?", "a": "After purchase, you receive instant access via email. You can open it on your phone, computer, tablet or print it." },
+      { "q": "What if I don't like it?", "a": "You have a 15-day unconditional guarantee. If you're not satisfied, we'll refund all your money." },
+      { "q": "How long do I have access?", "a": "Access is lifetime. You buy once and can check the recipes whenever you want." }
+    ],
+    "cta": "I WANT MY RECIPES NOW"
+  },
+  "finalCta": {
+    "title": "Don't Let Your Air Fryer Collect Dust",
+    "desc": "Transform your kitchen with 200+ easy recipes for just",
+    "price": "$2",
+    "cta": "I WANT TO START NOW",
+    "trustSecure": "Secure Purchase",
+    "trustGuarantee": "15-Day Guarantee",
+    "trustImmediate": "Instant Access"
+  },
+  "stickyCta": "I WANT MY RECIPES",
+  "footer": {
+    "rights": "+200 Delicious Air Fryer Recipes © 2026. All rights reserved.",
+    "disclaimer": "This site is not affiliated with Facebook, Google or any other platform."
+  }
+}
