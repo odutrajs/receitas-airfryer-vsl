@@ -1,9 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Brand, LogoMark } from '../components/Logo';
+import { trackMeta } from '../lib/metaPixel';
 import './home.css';
 
 const CHECKOUT_URL = '/thanks';
+
+function trackInitiateCheckout() {
+  trackMeta('InitiateCheckout');
+}
 
 const TEMPLATES = [
   { tag: 'Hook', title: '1-Second Pattern Interrupt', meta: 'Reels · TikTok' },
@@ -164,6 +169,7 @@ export default function HomePage() {
         'Go viral on Instagram Reels & TikTok with 120+ proven video templates and AI prompts that write your scripts in minutes.',
       );
     }
+    trackMeta('ViewContent');
   }, []);
 
   return (
@@ -176,7 +182,7 @@ export default function HomePage() {
             <LogoMark className="cf-logo__mark" />
             <Brand />
           </a>
-          <Link to={CHECKOUT_URL} className="cf-nav__cta">
+          <Link to={CHECKOUT_URL} className="cf-nav__cta" onClick={trackInitiateCheckout}>
             Get Access — $47
           </Link>
         </div>
@@ -201,7 +207,7 @@ export default function HomePage() {
                 Steal the structure that already performs. Then let AI write a scroll-stopping script for your niche in under 5 minutes.
               </p>
               <div className="cf-hero__actions">
-                <Link to={CHECKOUT_URL} className="cf-btn cf-btn--primary">
+                <Link to={CHECKOUT_URL} className="cf-btn cf-btn--primary" onClick={trackInitiateCheckout}>
                   Get Instant Access — $47
                 </Link>
                 <p className="cf-hero__micro">One-time payment · Lifetime access · 7 days free or your money back</p>
@@ -406,7 +412,11 @@ export default function HomePage() {
                   <li>Algorithm playbooks + monetization kit</li>
                   <li>All bonuses unlocked</li>
                 </ul>
-                <Link to={CHECKOUT_URL} className="cf-btn cf-btn--primary cf-btn--block">
+                <Link
+                  to={CHECKOUT_URL}
+                  className="cf-btn cf-btn--primary cf-btn--block"
+                  onClick={trackInitiateCheckout}
+                >
                   Get Instant Access — $47
                 </Link>
                 <p className="cf-price__secure">Secure checkout · 7 days free or your money back</p>
@@ -448,7 +458,7 @@ export default function HomePage() {
               <p className="cf-lead">
                 Instant access to the viral template vault + AI Script Engine — built for Instagram Reels and TikTok.
               </p>
-              <Link to={CHECKOUT_URL} className="cf-btn cf-btn--primary">
+              <Link to={CHECKOUT_URL} className="cf-btn cf-btn--primary" onClick={trackInitiateCheckout}>
                 Get ViralClip — $47
               </Link>
             </Fade>

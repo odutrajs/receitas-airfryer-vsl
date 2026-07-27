@@ -1,5 +1,7 @@
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Brand, LogoMark } from '../components/Logo';
+import { trackMeta } from '../lib/metaPixel';
 import './access.css';
 
 const STEPS = [
@@ -21,6 +23,10 @@ const STEPS = [
 ];
 
 export default function ThanksPage() {
+  useEffect(() => {
+    trackMeta('Purchase', { value: 47.0, currency: 'USD' });
+  }, []);
+
   return (
     <div className="vc vc-thanks">
       <div className="vc-thanks__glow" aria-hidden="true" />
